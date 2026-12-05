@@ -130,7 +130,7 @@ a:hover {
 }
 
 /* Styles Specific to Header */
-
+/*
 .container header {
     display: flex;
     flex-flow: row wrap;
@@ -171,7 +171,7 @@ a:hover {
 
     .container header div:last-child {
     }
-}
+}*/
 
 /* Styles Specific to Main content */
 

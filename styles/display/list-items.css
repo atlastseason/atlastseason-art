@@ -8,13 +8,13 @@
 }
 
 .list-items:hover {
-    background: none;
+
 }
 
 .list-items a:hover {
-    background: none;
+
 }
 
 .list-items li {
-    inline-size: var(--tiny);
+    inline-size: var(--small);
 }

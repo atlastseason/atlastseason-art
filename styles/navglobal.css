@@ -1,16 +1,63 @@
 header {
+    block-size: 100px;
+
+    inline-size: 100%;
+    z-index: 1;
+
 }
 
 nav {
+    block-size: 80px;
+    background-color: floralwhite;
     display: flex;
-    flex-wrap: wrap;
-    inline-size: 100%;
-    padding: 1rem;
-    justify-content: space-around;
+    justify-content: space-evenly;
+    align-self: baseline;
 }
 
 nav ul {
+    display: flex;
+    list-style: none;
 }
 
-@media screen and (max-width: 600px) {
+nav ul li {
+    padding-inline: 2rem;
+
+}
+
+aside {
+    position: fixed;
+}
+
+@media screen and (max-width: 1200px) {
+    aside {
+        display:none;
+    }
+}
+
+@media screen and (max-width: 800px) {
+
+    header {
+        block-size: unset;
+    }
+
+    nav {
+        block-size: unset;
+
+        inline-size: 100%;
+        z-index: 1;
+        background-color: floralwhite;
+    }
+
+    nav ul {
+        display: block;
+        list-style: none;
+    }
+
+    nav ul li {
+        padding-inline: 2rem;
+
+    }
+
+
+
 }

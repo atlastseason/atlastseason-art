@@ -1,4 +1,4 @@
-@layer theme, ci, display,button,animated;
+@layer theme, navglobal, ci, display,button,animated;
 
 @import url(theme.css) layer(theme);
 @import url(navglobal.css) layer(navglobal);
